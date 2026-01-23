@@ -10,4 +10,3 @@ export default function InputField({ type, placeholder, value, onChange }) {
     />
   );
 }
- 
